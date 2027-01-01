@@ -2,3 +2,6 @@ _build/build_log.txt
 load_profile.txt
 *.tmp
 *.pdb
+# 上傳工作坊時由遊戲產生
+Assets.zip*
+About/PublishedFileId.txt

@@ -17,8 +17,8 @@
     <li>
       <packageId>MatchaNeko.RimWarehub</packageId>
       <displayName>RimWarehub</displayName>
-      <downloadUrl>https://steamcommunity.com/app/294100/workshop/</downloadUrl>
-      <steamWorkshopUrl>https://steamcommunity.com/app/294100/workshop/</steamWorkshopUrl>
+      <downloadUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3867918670</downloadUrl>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3867918670</steamWorkshopUrl>
     </li>
   </modDependencies>
   <loadAfter>
