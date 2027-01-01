@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <RWARE_StatPowerDraw>Power use on the RE network</RWARE_StatPowerDraw>
+  <RWARE_StatPowerDrawDesc>Power that the RE controller draws for this device.</RWARE_StatPowerDrawDesc>
+  <RWARE_NoController>No RE controller on this cable network</RWARE_NoController>
+  <RWARE_NetworkConflict>Network conflict: more than one RE controller</RWARE_NetworkConflict>
+  <RWARE_DigitalUsage>Digital storage: {0} / {1} slots</RWARE_DigitalUsage>
+  <RWARE_StatFields>Storage slots</RWARE_StatFields>
+  <RWARE_StatFieldsDesc>How many stacks this unit can hold. Up to {0} different kinds of items fit in one unit.</RWARE_StatFieldsDesc>
+  <RWARE_UnitUsage>Slots: {0} / {1}, kinds: {2} / {3}</RWARE_UnitUsage>
+  <RWARE_PartitionPriority>Priority: {0}</RWARE_PartitionPriority>
+  <RWARE_TabPartition>Partition</RWARE_TabPartition>
+  <RWARE_TabUnits>Storage units</RWARE_TabUnits>
+  <RWARE_TabFilter>Filter</RWARE_TabFilter>
+  <RWARE_TabHub>Workbenches</RWARE_TabHub>
+  <RWARE_ArrayUnits>Storage units: {0} / {1}</RWARE_ArrayUnits>
+  <RWARE_LocationMulti>{0} places</RWARE_LocationMulti>
+  <RWARE_SelectArray>Select drive array</RWARE_SelectArray>
+  <RWARE_SlotEmpty>Empty</RWARE_SlotEmpty>
+  <RWARE_SlotEmptyHint>Select a colonist and right-click a storage unit or this array to insert a unit.</RWARE_SlotEmptyHint>
+  <RWARE_CopyPartition>Copy partition settings</RWARE_CopyPartition>
+  <RWARE_PastePartition>Paste partition settings</RWARE_PastePartition>
+  <RWARE_Eject>Eject</RWARE_Eject>
+  <RWARE_PartitionOf>Partition of slot {0}: {1}</RWARE_PartitionOf>
+  <RWARE_InsertIntoArray>Insert into drive array</RWARE_InsertIntoArray>
+  <RWARE_InsertIntoArrayNamed>{0} ({1}, {2} / {3})</RWARE_InsertIntoArrayNamed>
+  <RWARE_InsertUnit>Insert a storage unit</RWARE_InsertUnit>
+  <RWARE_InsertUnitNamed>Insert {0}</RWARE_InsertUnitNamed>
+  <RWARE_ReasonForbidden>forbidden</RWARE_ReasonForbidden>
+  <RWARE_ReasonUnreachable>no path</RWARE_ReasonUnreachable>
+  <RWARE_ReasonInUse>in use</RWARE_ReasonInUse>
+  <RWARE_ReasonNoArray>no drive array with a free slot</RWARE_ReasonNoArray>
+  <RWARE_ReasonArrayFull>full</RWARE_ReasonArrayFull>
+  <RWARE_ReasonNoUnit>no storage unit available</RWARE_ReasonNoUnit>
+  <RWARE_ReasonHasCard>already has a card</RWARE_ReasonHasCard>
+  <RWARE_ReasonNoCard>no sync card available</RWARE_ReasonNoCard>
+  <RWARE_ReasonAlreadyBound>already bound to this network</RWARE_ReasonAlreadyBound>
+  <RWARE_NetworkFull>Network is full</RWARE_NetworkFull>
+  <RWARE_KeepCount>Keep: {0}</RWARE_KeepCount>
+  <RWARE_KeepCountDesc>How many of each chosen item to keep in the cell in front of the bus. 0 means nothing is taken out.</RWARE_KeepCountDesc>
+  <RWARE_OutputNotStorage>The cell in front is not a stockpile or shelf, so pawns may haul the items away.</RWARE_OutputNotStorage>
+  <RWARE_OutputHeldBack>Not output, because a higher-priority cabinet in this network would take them back: {0}</RWARE_OutputHeldBack>
+  <RWARE_StorageBusNoTarget>No container in front of the bus</RWARE_StorageBusNoTarget>
+  <RWARE_StorageBusTarget>Connected: {0} ({1} items)</RWARE_StorageBusTarget>
+  <RWARE_DestroyCard>Destroy card</RWARE_DestroyCard>
+  <RWARE_DestroyCardDesc>Destroy this sync card. The other card with the same number will no longer have a partner.</RWARE_DestroyCardDesc>
+  <RWARE_DestroyCardConfirm>Destroy {0}? This cannot be undone.</RWARE_DestroyCardConfirm>
+  <RWARE_EjectCard>Eject card</RWARE_EjectCard>
+  <RWARE_EjectCardDesc>Take the sync card out. The link is cut.</RWARE_EjectCardDesc>
+  <RWARE_BridgeNoCard>No sync card inserted</RWARE_BridgeNoCard>
+  <RWARE_BridgeNoPartner>No other quantum bridge has card #{0}</RWARE_BridgeNoPartner>
+  <RWARE_BridgeNoPower>No power</RWARE_BridgeNoPower>
+  <RWARE_BridgePartnerNoPower>The bridge at {0} has no power</RWARE_BridgePartnerNoPower>
+  <RWARE_BridgeTwoControllers>Not linked: both networks have a controller</RWARE_BridgeTwoControllers>
+  <RWARE_BridgeLinked>Quantum link: {0}</RWARE_BridgeLinked>
+  <RWARE_InsertCard>Insert a sync card</RWARE_InsertCard>
+  <RWARE_InsertCardNamed>Insert {0}</RWARE_InsertCardNamed>
+  <RWARE_WirelessUnbound>Not bound to a network (select the wearer and right-click an RE terminal)</RWARE_WirelessUnbound>
+  <RWARE_WirelessBound>Bound to: {0}</RWARE_WirelessBound>
+  <RWARE_WirelessReady>Ready to use.</RWARE_WirelessReady>
+  <RWARE_WirelessColonistOnly>Only colonists can use it.</RWARE_WirelessColonistOnly>
+  <RWARE_WirelessNoSignal>No signal: the network is on another map and has no running RE transmitter.</RWARE_WirelessNoSignal>
+  <RWARE_WirelessBoundMessage>{0}'s wireless access terminal is now bound to {1}.</RWARE_WirelessBoundMessage>
+  <RWARE_BindWireless>Bind wireless access terminal to {0}</RWARE_BindWireless>
+  <RWARE_TransmitterOn>Transmitting: this network can trade across maps, and wireless access terminals work on other maps.</RWARE_TransmitterOn>
+  <RWARE_TransmitterOff>Not transmitting (not connected to a running network)</RWARE_TransmitterOff>
+  <RWARE_FetchReport>fetching {0} x{1} from an RE terminal.</RWARE_FetchReport>
+  <RWARE_FetchReportWireless>fetching {0} x{1} with a wireless access terminal.</RWARE_FetchReportWireless>
+  <RWARE_HubTables>Linked workbenches: {0} / {1}</RWARE_HubTables>
+  <RWARE_HubTable>{0} ({1} bills)</RWARE_HubTable>
+  <RWARE_HubNoTables>No workbenches linked. Workbenches within 8 cells link automatically.</RWARE_HubNoTables>
+  <RWARE_IncubatorContents>Contents: {0} / {1} (embryos {2}, flawed crystals {3})</RWARE_IncubatorContents>
+  <RWARE_IncubatorProgress>Growth: {0}</RWARE_IncubatorProgress>
+  <RWARE_IncubatorGrown>Fully grown, waiting to be harvested</RWARE_IncubatorGrown>
+  <RWARE_IncubatorPaused>Growth paused: {0}</RWARE_IncubatorPaused>
+  <RWARE_IncubatorNoPower>no power</RWARE_IncubatorNoPower>
+  <RWARE_IncubatorOutdoors>must be indoors</RWARE_IncubatorOutdoors>
+  <RWARE_IncubatorTooHot>too hot</RWARE_IncubatorTooHot>
+  <RWARE_IncubatorNoCatalyst>no neutroamine</RWARE_IncubatorNoCatalyst>
+  <RWARE_IncubatorSpeed>Growth speed: {0} ({1} left)</RWARE_IncubatorSpeed>
+  <RWARE_IncubatorIdeal>Suitable temperature: {0} or lower is best, stops above {1}</RWARE_IncubatorIdeal>
+  <RWARE_AcceptEmbryo>Accept embryos</RWARE_AcceptEmbryo>
+  <RWARE_AcceptEmbryoDesc>Let pawns fill the incubator with Rymtus crystal embryos.</RWARE_AcceptEmbryoDesc>
+  <RWARE_AcceptFlawed>Accept flawed crystals</RWARE_AcceptFlawed>
+  <RWARE_AcceptFlawedDesc>Let pawns fill the incubator with flawed Rymtus crystals. Making embryos from them first gives more crystals.</RWARE_AcceptFlawedDesc>
+  <RWARE_NoCrystalMaterial>no crystal material available</RWARE_NoCrystalMaterial>
+
+</LanguageData>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <RWARE_StatPowerDraw>RE 網路耗電</RWARE_StatPowerDraw>
+  <RWARE_StatPowerDrawDesc>這個裝置由 RE控制器代付的電力。</RWARE_StatPowerDrawDesc>
+  <RWARE_NoController>線纜網路上沒有 RE控制器</RWARE_NoController>
+  <RWARE_NetworkConflict>網路衝突：有兩座以上的 RE控制器</RWARE_NetworkConflict>
+  <RWARE_DigitalUsage>數位儲存：{0} / {1} 欄</RWARE_DigitalUsage>
+  <RWARE_StatFields>儲存欄位</RWARE_StatFields>
+  <RWARE_StatFieldsDesc>可以保存的疊數，一疊佔一欄。每個單元最多 {0} 種物品。</RWARE_StatFieldsDesc>
+  <RWARE_UnitUsage>欄位：{0} / {1}，種類：{2} / {3}</RWARE_UnitUsage>
+  <RWARE_PartitionPriority>優先度：{0}</RWARE_PartitionPriority>
+  <RWARE_TabPartition>分區</RWARE_TabPartition>
+  <RWARE_TabUnits>儲存單元</RWARE_TabUnits>
+  <RWARE_TabFilter>過濾</RWARE_TabFilter>
+  <RWARE_TabHub>工作台</RWARE_TabHub>
+  <RWARE_ArrayUnits>儲存單元：{0} / {1}</RWARE_ArrayUnits>
+  <RWARE_LocationMulti>{0} 處</RWARE_LocationMulti>
+  <RWARE_SelectArray>選取所在驅動陣列</RWARE_SelectArray>
+  <RWARE_SlotEmpty>空的</RWARE_SlotEmpty>
+  <RWARE_SlotEmptyHint>選取殖民者，在儲存單元或陣列上按右鍵就能插入。</RWARE_SlotEmptyHint>
+  <RWARE_CopyPartition>複製分區設定</RWARE_CopyPartition>
+  <RWARE_PastePartition>貼上分區設定</RWARE_PastePartition>
+  <RWARE_Eject>拔出</RWARE_Eject>
+  <RWARE_PartitionOf>第 {0} 欄的分區：{1}</RWARE_PartitionOf>
+  <RWARE_InsertIntoArray>插入驅動陣列</RWARE_InsertIntoArray>
+  <RWARE_InsertIntoArrayNamed>{0}（{1}，{2} / {3}）</RWARE_InsertIntoArrayNamed>
+  <RWARE_InsertUnit>插入儲存單元</RWARE_InsertUnit>
+  <RWARE_InsertUnitNamed>插入{0}</RWARE_InsertUnitNamed>
+  <RWARE_ReasonForbidden>被禁止</RWARE_ReasonForbidden>
+  <RWARE_ReasonUnreachable>無法到達</RWARE_ReasonUnreachable>
+  <RWARE_ReasonInUse>正在使用</RWARE_ReasonInUse>
+  <RWARE_ReasonNoArray>沒有空欄位的驅動陣列</RWARE_ReasonNoArray>
+  <RWARE_ReasonArrayFull>已滿</RWARE_ReasonArrayFull>
+  <RWARE_ReasonNoUnit>沒有可用的儲存單元</RWARE_ReasonNoUnit>
+  <RWARE_ReasonHasCard>已經插了卡</RWARE_ReasonHasCard>
+  <RWARE_ReasonNoCard>沒有可用的同步卡</RWARE_ReasonNoCard>
+  <RWARE_ReasonAlreadyBound>已經綁定這個網路</RWARE_ReasonAlreadyBound>
+  <RWARE_NetworkFull>網路已滿</RWARE_NetworkFull>
+  <RWARE_KeepCount>保持數量：{0}</RWARE_KeepCount>
+  <RWARE_KeepCountDesc>每種選擇的物品在面板前面那一格保持幾個。0 表示不輸出。</RWARE_KeepCountDesc>
+  <RWARE_OutputNotStorage>前面那一格不是儲存區或貨架，小人可能會把東西搬走。</RWARE_OutputNotStorage>
+  <RWARE_OutputHeldBack>這些物品沒有輸出，因為網路裡優先度更高的倉儲櫃會把它們收回去：{0}</RWARE_OutputHeldBack>
+  <RWARE_StorageBusNoTarget>前面沒有可以連接的容器</RWARE_StorageBusNoTarget>
+  <RWARE_StorageBusTarget>連接：{0}（{1} 件）</RWARE_StorageBusTarget>
+  <RWARE_DestroyCard>銷毀</RWARE_DestroyCard>
+  <RWARE_DestroyCardDesc>銷毀這張同步卡。同編號的另一張卡將無法再連線。</RWARE_DestroyCardDesc>
+  <RWARE_DestroyCardConfirm>要銷毀{0}嗎？這個動作無法復原。</RWARE_DestroyCardConfirm>
+  <RWARE_EjectCard>取出同步卡</RWARE_EjectCard>
+  <RWARE_EjectCardDesc>取出同步卡，連線會中斷。</RWARE_EjectCardDesc>
+  <RWARE_BridgeNoCard>沒有插入同步卡</RWARE_BridgeNoCard>
+  <RWARE_BridgeNoPartner>沒有其他量子橋插著 #{0} 的卡</RWARE_BridgeNoPartner>
+  <RWARE_BridgeNoPower>沒有電力</RWARE_BridgeNoPower>
+  <RWARE_BridgePartnerNoPower>位於 {0} 的量子橋沒有電力</RWARE_BridgePartnerNoPower>
+  <RWARE_BridgeTwoControllers>無法連線：兩邊的網路都有控制器</RWARE_BridgeTwoControllers>
+  <RWARE_BridgeLinked>量子連結：{0}</RWARE_BridgeLinked>
+  <RWARE_InsertCard>插入同步卡</RWARE_InsertCard>
+  <RWARE_InsertCardNamed>插入{0}</RWARE_InsertCardNamed>
+  <RWARE_WirelessUnbound>還沒有綁定網路（選取戴著的殖民者，右鍵RE終端綁定）</RWARE_WirelessUnbound>
+  <RWARE_WirelessBound>綁定：{0}</RWARE_WirelessBound>
+  <RWARE_WirelessReady>可以使用。</RWARE_WirelessReady>
+  <RWARE_WirelessColonistOnly>只有殖民者能使用。</RWARE_WirelessColonistOnly>
+  <RWARE_WirelessNoSignal>沒有訊號：網路在其他地圖，而且沒有運作中的發信器。</RWARE_WirelessNoSignal>
+  <RWARE_WirelessBoundMessage>{0}的無線存取終端已綁定到{1}。</RWARE_WirelessBoundMessage>
+  <RWARE_BindWireless>把無線存取終端綁定到{0}</RWARE_BindWireless>
+  <RWARE_TransmitterOn>發信中：這個網路可以跨地圖交易，無線存取終端在其他地圖也能使用。</RWARE_TransmitterOn>
+  <RWARE_TransmitterOff>沒有發信（沒有接上運作中的網路）</RWARE_TransmitterOff>
+  <RWARE_FetchReport>正在從 RE終端取用{0} x{1}。</RWARE_FetchReport>
+  <RWARE_FetchReportWireless>正在用無線存取終端取用{0} x{1}。</RWARE_FetchReportWireless>
+  <RWARE_HubTables>連結的工作台：{0} / {1}</RWARE_HubTables>
+  <RWARE_HubTable>{0}（{1} 項工作）</RWARE_HubTable>
+  <RWARE_HubNoTables>沒有連結的工作台。8 格內的工作台會自動連結。</RWARE_HubNoTables>
+  <RWARE_IncubatorContents>內含：{0} / {1}（原胚 {2}、瑕疵晶體 {3}）</RWARE_IncubatorContents>
+  <RWARE_IncubatorProgress>生長進度：{0}</RWARE_IncubatorProgress>
+  <RWARE_IncubatorGrown>已長好，等待採收</RWARE_IncubatorGrown>
+  <RWARE_IncubatorPaused>生長暫停：{0}</RWARE_IncubatorPaused>
+  <RWARE_IncubatorNoPower>沒有電力</RWARE_IncubatorNoPower>
+  <RWARE_IncubatorOutdoors>必須在室內</RWARE_IncubatorOutdoors>
+  <RWARE_IncubatorTooHot>太熱</RWARE_IncubatorTooHot>
+  <RWARE_IncubatorNoCatalyst>沒有中性胺</RWARE_IncubatorNoCatalyst>
+  <RWARE_IncubatorSpeed>生長速度：{0}（剩下 {1}）</RWARE_IncubatorSpeed>
+  <RWARE_IncubatorIdeal>適合溫度：{0} 以下最快，高於 {1} 停止</RWARE_IncubatorIdeal>
+  <RWARE_AcceptEmbryo>收原胚</RWARE_AcceptEmbryo>
+  <RWARE_AcceptEmbryoDesc>允許小人把 Rymtus 晶體原胚裝進來。</RWARE_AcceptEmbryoDesc>
+  <RWARE_AcceptFlawed>收瑕疵晶體</RWARE_AcceptFlawed>
+  <RWARE_AcceptFlawedDesc>允許小人把瑕疵 Rymtus 晶體裝進來。先做成原胚比較划算。</RWARE_AcceptFlawedDesc>
+  <RWARE_NoCrystalMaterial>沒有可用的晶體原料</RWARE_NoCrystalMaterial>
+
+</LanguageData>

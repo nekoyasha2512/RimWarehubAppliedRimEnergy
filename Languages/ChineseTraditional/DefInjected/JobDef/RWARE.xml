@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <RWARE_InsertStorageUnit.reportString>正在把TargetA插進TargetB。</RWARE_InsertStorageUnit.reportString>
+  <RWARE_InsertSyncCard.reportString>正在把TargetA插進TargetB。</RWARE_InsertSyncCard.reportString>
+  <RWARE_BindWireless.reportString>正在把無線存取終端綁定到TargetA。</RWARE_BindWireless.reportString>
+  <RWARE_FetchToInventory.reportString>正在取用TargetB。</RWARE_FetchToInventory.reportString>
+  <RWARE_FetchToHands.reportString>正在取用TargetB。</RWARE_FetchToHands.reportString>
+  <RWARE_FetchToIngest.reportString>正在取用TargetB。</RWARE_FetchToIngest.reportString>
+  <RWARE_FetchToRefuel.reportString>正在取用TargetB。</RWARE_FetchToRefuel.reportString>
+  <RWARE_FetchToFeedBaby.reportString>正在取用TargetB。</RWARE_FetchToFeedBaby.reportString>
+  <RWARE_FetchToWear.reportString>正在取用TargetB。</RWARE_FetchToWear.reportString>
+  <RWARE_FetchToReload.reportString>正在取用TargetB。</RWARE_FetchToReload.reportString>
+  <RWARE_FetchToTransporter.reportString>正在取用TargetB。</RWARE_FetchToTransporter.reportString>
+  <RWARE_FetchToCaravan.reportString>正在取用TargetB。</RWARE_FetchToCaravan.reportString>
+  <RWARE_FillIncubator.reportString>正在為TargetA裝料。</RWARE_FillIncubator.reportString>
+  <RWARE_HarvestIncubator.reportString>正在採收TargetA。</RWARE_HarvestIncubator.reportString>
+
+</LanguageData>

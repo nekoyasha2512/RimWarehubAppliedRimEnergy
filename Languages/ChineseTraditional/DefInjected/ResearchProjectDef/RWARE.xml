@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <RWARE_Research_AppliedRimEnergy.label>邊緣倉儲：應用能源</RWARE_Research_AppliedRimEnergy.label>
+  <RWARE_Research_AppliedRimEnergy.description>研究 Rymtus 晶體，並用晶體催生器培養。完成時會有一艘載著第一批材料的補給艙墜落在附近。</RWARE_Research_AppliedRimEnergy.description>
+  <RWARE_Research_DigitalHub.label>數位中樞</RWARE_Research_DigitalHub.label>
+  <RWARE_Research_DigitalHub.description>建立能把物品變成資料的 RE 網路，包含線纜、控制器、終端、驅動陣列、匯流排和供應中樞。</RWARE_Research_DigitalHub.description>
+  <RWARE_Research_QuantumLink.label>量子連結</RWARE_Research_QuantumLink.label>
+  <RWARE_Research_QuantumLink.description>用量子橋跨地圖連接 RE 網路，並用無線裝置直接取用物品。</RWARE_Research_QuantumLink.description>
+  <RWARE_Research_MoreDisks.label>更多硬碟</RWARE_Research_MoreDisks.label>
+  <RWARE_Research_MoreDisks.description>製作容量更大的 RE儲存單元（32x 到 256x）。</RWARE_Research_MoreDisks.description>
+
+</LanguageData>

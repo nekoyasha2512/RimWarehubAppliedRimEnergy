@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <RecipeDef>
+    <defName>RWARE_MakeEmbryo_Flawed</defName>
+    <label>make Rymtus crystal embryos (flawed crystal)</label>
+    <description>Make 5 Rymtus crystal embryos from 1 flawed crystal and 10 stone blocks.</description>
+    <jobString>Making Rymtus crystal embryos.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workAmount>1000</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>RWARE_RymtusFlawed</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>StoneBlocks</li>
+          </categories>
+        </filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories>
+        <li>StoneBlocks</li>
+      </categories>
+      <thingDefs>
+        <li>RWARE_RymtusFlawed</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RWARE_RymtusEmbryo>5</RWARE_RymtusEmbryo>
+    </products>
+    <recipeUsers>
+      <li>RWARE_ComponentBench</li>
+    </recipeUsers>
+    <researchPrerequisite>RWARE_Research_AppliedRimEnergy</researchPrerequisite>
+    <workSkill>Crafting</workSkill>
+    <displayPriority>100</displayPriority>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>RWARE_MakeEmbryo_Neutroamine</defName>
+    <label>make Rymtus crystal embryos (neutroamine)</label>
+    <description>Make 5 Rymtus crystal embryos from 1 neutroamine and 10 stone blocks.</description>
+    <jobString>Making Rymtus crystal embryos.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workAmount>1000</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Neutroamine</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>StoneBlocks</li>
+          </categories>
+        </filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories>
+        <li>StoneBlocks</li>
+      </categories>
+      <thingDefs>
+        <li>Neutroamine</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RWARE_RymtusEmbryo>5</RWARE_RymtusEmbryo>
+    </products>
+    <recipeUsers>
+      <li>RWARE_ComponentBench</li>
+    </recipeUsers>
+    <researchPrerequisite>RWARE_Research_AppliedRimEnergy</researchPrerequisite>
+    <workSkill>Crafting</workSkill>
+    <displayPriority>101</displayPriority>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>RWARE_MakeEmbryo_Chemfuel</defName>
+    <label>make Rymtus crystal embryos (chemfuel)</label>
+    <description>Make 5 Rymtus crystal embryos from 15 chemfuel and 10 stone blocks.</description>
+    <jobString>Making Rymtus crystal embryos.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workAmount>1000</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Chemfuel</li>
+          </thingDefs>
+        </filter>
+        <count>15</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>StoneBlocks</li>
+          </categories>
+        </filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories>
+        <li>StoneBlocks</li>
+      </categories>
+      <thingDefs>
+        <li>Chemfuel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RWARE_RymtusEmbryo>5</RWARE_RymtusEmbryo>
+    </products>
+    <recipeUsers>
+      <li>RWARE_ComponentBench</li>
+    </recipeUsers>
+    <researchPrerequisite>RWARE_Research_AppliedRimEnergy</researchPrerequisite>
+    <workSkill>Crafting</workSkill>
+    <displayPriority>102</displayPriority>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>RWARE_MakeSyncCards</defName>
+    <label>make network sync cards x2</label>
+    <description>Make a pair of network sync cards that share one number.</description>
+    <jobString>Making network sync cards.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workAmount>6000</workAmount>
+    <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Plasteel</li>
+          </thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentSpacer</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>RWARE_RymtusFlawless</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Plasteel</li>
+        <li>ComponentSpacer</li>
+        <li>RWARE_RymtusFlawless</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RWARE_SyncCard>2</RWARE_SyncCard>
+    </products>
+    <recipeUsers>
+      <li>RWARE_ComponentBench</li>
+    </recipeUsers>
+    <researchPrerequisite>RWARE_Research_QuantumLink</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>8</Crafting>
+    </skillRequirements>
+    <workSkill>Crafting</workSkill>
+    <displayPriority>290</displayPriority>
+  </RecipeDef>
+
+</Defs>

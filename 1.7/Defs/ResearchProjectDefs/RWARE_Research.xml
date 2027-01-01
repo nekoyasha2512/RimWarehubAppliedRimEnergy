@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ResearchTabDef>
+    <defName>RWARE_ResearchTab</defName>
+    <label>Applied RimEnergy</label>
+    <generalTitle>Applied RimEnergy research projects</generalTitle>
+    <generalDescription>Turn items into data with Rymtus crystals and manage them over RE networks.</generalDescription>
+  </ResearchTabDef>
+
+  <ResearchProjectDef>
+    <defName>RWARE_Research_AppliedRimEnergy</defName>
+    <label>RimWarehub: Applied RimEnergy</label>
+    <description>Study Rymtus crystals and grow them in crystal incubators. When this is finished, a supply pod with the first materials will crash nearby.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>RWARE_ResearchTab</tab>
+    <prerequisites>
+      <li>MultiAnalyzer</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>1.00</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>RWARE_Research_DigitalHub</defName>
+    <label>digital hub</label>
+    <description>Build RE networks that store items as data, with cables, controllers, terminals, drive arrays, buses and supply hubs.</description>
+    <baseCost>3000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>RWARE_ResearchTab</tab>
+    <prerequisites>
+      <li>RWARE_Research_AppliedRimEnergy</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>1.00</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>RWARE_Research_QuantumLink</defName>
+    <label>quantum link</label>
+    <description>Join RE networks across maps with quantum bridges, and use them without a terminal through wireless devices.</description>
+    <baseCost>4500</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>RWARE_ResearchTab</tab>
+    <prerequisites>
+      <li>RWARE_Research_DigitalHub</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>0.50</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>RWARE_Research_MoreDisks</defName>
+    <label>more disks</label>
+    <description>Make RE storage units with more room, from 32x to 256x.</description>
+    <baseCost>3000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>RWARE_ResearchTab</tab>
+    <prerequisites>
+      <li>RWARE_Research_DigitalHub</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>1.50</researchViewY>
+  </ResearchProjectDef>
+
+</Defs>

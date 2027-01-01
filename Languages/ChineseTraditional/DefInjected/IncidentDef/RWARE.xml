@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <RWARE_RymtusPodCrash.label>Rymtus 補給艙墜落</RWARE_RymtusPodCrash.label>
+  <RWARE_RymtusPodCrash.letterLabel>Rymtus 補給艙墜落</RWARE_RymtusPodCrash.letterLabel>
+  <RWARE_RymtusPodCrash.letterText>一批補給艙正墜落在附近。\n\n你們對 Rymtus 晶體的研究引起了某個不明人士的注意。艙裡有一個 Rymtus 晶核，以及足夠建造一座晶體催生器的晶體。\n\n晶核在 0°C 以上會衰變，請冷凍保存或盡快使用。</RWARE_RymtusPodCrash.letterText>
+
+</LanguageData>

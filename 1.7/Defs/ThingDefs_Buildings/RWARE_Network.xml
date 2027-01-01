@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="BuildingBase" Name="RWARE_CableBase">
+    <defName>RWARE_Cable</defName>
+    <label>RE cable</label>
+    <description>Carries both data and power for the RE network. RE devices connect to the nearest cable, RE controller or quantum bridge within 6 cells. Can be placed under walls and other buildings, and in the same cell as power conduits.</description>
+    <thingClass>Building</thingClass>
+    <designationCategory>RimWarehub</designationCategory>
+    <uiOrder>8000</uiOrder>
+    <replaceTags>
+      <li>RWARE_Cable</li>
+    </replaceTags>
+    <!-- 連接方向由 Graphic_RECable 自己判斷，不要加 linkType -->
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Buildings/Cable/RECable_Atlas</texPath>
+      <graphicClass>RimWarehub.AppliedRimEnergy.Graphic_RECable</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <uiIconPath>RimWarehubAppliedRimEnergy/Buildings/Cable/RECable_MenuIcon</uiIconPath>
+    <uiIconScale>0.7</uiIconScale>
+    <building>
+      <isEdifice>false</isEdifice>
+      <isInert>true</isInert>
+      <ai_chillDestination>false</ai_chillDestination>
+      <canLandGravshipOn>true</canLandGravshipOn>
+      <canConstructInCorner>true</canConstructInCorner>
+    </building>
+    <drawerType>MapMeshOnly</drawerType>
+    <altitudeLayer>Conduits</altitudeLayer>
+    <passability>Standable</passability>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <noRightClickDraftAttack>true</noRightClickDraftAttack>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToBuild>35</WorkToBuild>
+      <Flammability>0.7</Flammability>
+      <Beauty>-2</Beauty>
+    </statBases>
+    <drawStyleCategory>Conduits</drawStyleCategory>
+    <costList>
+      <Steel>1</Steel>
+    </costList>
+    <comps>
+      <li Class="RimWarehub.AppliedRimEnergy.CompProperties_RENode">
+        <isTransmitter>true</isTransmitter>
+      </li>
+    </comps>
+    <placeWorkers>
+      <li>RimWarehub.AppliedRimEnergy.PlaceWorker_RECable</li>
+    </placeWorkers>
+    <rotatable>false</rotatable>
+    <selectable>true</selectable>
+    <neverMultiSelect>true</neverMultiSelect>
+    <soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <constructEffect>ConstructMetal</constructEffect>
+    <clearBuildingArea>false</clearBuildingArea>
+    <researchPrerequisites>
+      <li>RWARE_Research_DigitalHub</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RWARE_CableBase">
+    <defName>RWARE_HiddenCable</defName>
+    <label>hidden RE cable</label>
+    <description>An RE cable hidden under the floor. Works like a normal RE cable. Tougher, but slower to build and more expensive.</description>
+    <uiOrder>8001</uiOrder>
+    <graphicData>
+      <color>(0,0,0,0)</color>
+    </graphicData>
+    <uiIconPath>RimWarehubAppliedRimEnergy/Buildings/Cable/REHiddenCable_MenuIcon</uiIconPath>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>280</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+    </statBases>
+    <costList>
+      <Steel>2</Steel>
+    </costList>
+    <constructEffect>ConstructDirt</constructEffect>
+    <building>
+      <ai_neverTrashThis>true</ai_neverTrashThis>
+      <isTargetable>false</isTargetable>
+      <expandHomeArea>false</expandHomeArea>
+      <canBeDamagedByAttacks>false</canBeDamagedByAttacks>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="RWARE_BuildingBase">
+    <defName>RWARE_Controller</defName>
+    <label>RE controller</label>
+    <description>The core of an RE network. Devices joined to it by RE cables share one warehouse network, together with linked cabinets. The controller draws power for the whole cable network. Only one controller can be on a cable network.\n\nCan be built directly over a warehouse controller to upgrade it. The network name and links are kept.</description>
+    <thingClass>RimWarehub.AppliedRimEnergy.Building_REController</thingClass>
+    <uiOrder>8002</uiOrder>
+    <replaceTags>
+      <li>RimWarehub_Controller</li>
+    </replaceTags>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Buildings/Controller/REController</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <damageData>
+        <rect>(0.05,0.05,0.9,0.9)</rect>
+      </damageData>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>4000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Mass>40</Mass>
+    </statBases>
+    <costList>
+      <Steel>150</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <RWARE_RymtusFlawless>10</RWARE_RymtusFlawless>
+    </costList>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>500</basePowerConsumption>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="RimWarehub.AppliedRimEnergy.CompProperties_RENode">
+        <isTransmitter>true</isTransmitter>
+      </li>
+    </comps>
+    <placeWorkers>
+      <li>RimWarehub.AppliedRimEnergy.PlaceWorker_RENode</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>RWARE_Research_DigitalHub</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RWARE_WallPanelBase">
+    <defName>RWARE_Terminal</defName>
+    <label>RE terminal</label>
+    <description>A wall-mounted access point for an RE network. Pawns haul items here to store them in cabinets, digital storage and connected containers, and walk here to fetch what they need. You can open it to take items out.\n\nCan be built directly over a wall terminal to upgrade it.</description>
+    <thingClass>RimWarehub.AppliedRimEnergy.Building_RETerminal</thingClass>
+    <uiOrder>8003</uiOrder>
+    <replaceTags>
+      <li>RimWarehub_Terminal</li>
+    </replaceTags>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Buildings/Terminal/RETerminal</texPath>
+      <graphicClass>RimWarehub.Graphic_WarehubTerminal</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>1200</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Mass>6</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+      <RWARE_RymtusFlawless>5</RWARE_RymtusFlawless>
+    </costList>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+    <building>
+      <fixedStorageSettings>
+        <filter>
+          <categories>
+            <li>Root</li>
+          </categories>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Preferred</priority>
+        <filter>
+          <categories>
+            <li>Root</li>
+          </categories>
+          <disallowedCategories>
+            <li>Chunks</li>
+          </disallowedCategories>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+    <inspectorTabs>
+      <li>ITab_Storage</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="RimWarehub.AppliedRimEnergy.CompProperties_RENode">
+        <powerDraw>100</powerDraw>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>RWARE_Research_DigitalHub</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RWARE_BuildingBase">
+    <defName>RWARE_DriveArray</defName>
+    <label>RE drive array</label>
+    <description>Holds up to 8 RE storage units and connects them to the RE network. Select a colonist and right-click a storage unit or this array to insert units. Units keep their contents when taken out.</description>
+    <thingClass>RimWarehub.AppliedRimEnergy.Building_REDriveArray</thingClass>
+    <uiOrder>8004</uiOrder>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Buildings/DriveArray/REDriveArray</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2,1)</drawSize>
+      <damageData>
+        <rect>(0.05,0.05,0.9,0.9)</rect>
+      </damageData>
+    </graphicData>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>3000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <costList>
+      <Plasteel>50</Plasteel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <RWARE_RymtusFlawless>8</RWARE_RymtusFlawless>
+    </costList>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <inspectorTabs>
+      <li>RimWarehub.AppliedRimEnergy.ITab_REUnits</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="RimWarehub.AppliedRimEnergy.CompProperties_RENode">
+        <powerDraw>80</powerDraw>
+      </li>
+    </comps>
+    <placeWorkers>
+      <li>RimWarehub.AppliedRimEnergy.PlaceWorker_RENode</li>
+    </placeWorkers>
+    <modExtensions>
+      <!-- 單位是貼圖像素，左上角是原點；換貼圖時要一起改 -->
+      <li Class="RimWarehub.AppliedRimEnergy.DriveArrayGraphicsExtension">
+        <textureSize>(256,128)</textureSize>
+        <unitStart>(23,58.5)</unitStart>
+        <ledStart>(23,104)</ledStart>
+        <spacing>30</spacing>
+        <unitSize>(26,77)</unitSize>
+        <ledSize>(8,8)</ledSize>
+        <ledGreen>RimWarehubAppliedRimEnergy/Buildings/DriveArray/Slot/REDriveArray_LED_Green</ledGreen>
+        <ledYellow>RimWarehubAppliedRimEnergy/Buildings/DriveArray/Slot/REDriveArray_LED_Yellow</ledYellow>
+        <ledRed>RimWarehubAppliedRimEnergy/Buildings/DriveArray/Slot/REDriveArray_LED_Red</ledRed>
+      </li>
+    </modExtensions>
+    <researchPrerequisites>
+      <li>RWARE_Research_DigitalHub</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RWARE_WallPanelBase">
+    <defName>RWARE_InputBus</defName>
+    <label>RE input bus</label>
+    <description>Moves items lying in the cell in front of it into the RE network, one stack every second. The filter sets which items it takes.</description>
+    <thingClass>RimWarehub.AppliedRimEnergy.Building_REInputBus</thingClass>
+    <uiOrder>8005</uiOrder>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Buildings/InputBus/REInputBus</texPath>
+      <graphicClass>RimWarehub.Graphic_WarehubTerminal</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToBuild>1000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Mass>5</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+      <RWARE_RymtusFlawless>5</RWARE_RymtusFlawless>
+    </costList>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+    <inspectorTabs>
+      <li>RimWarehub.AppliedRimEnergy.ITab_REBusFilter</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="RimWarehub.AppliedRimEnergy.CompProperties_RENode">
+        <powerDraw>60</powerDraw>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>RWARE_Research_DigitalHub</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RWARE_WallPanelBase">
+    <defName>RWARE_OutputBus</defName>
+    <label>RE output bus</label>
+    <description>Keeps the cell in front of it stocked with items from the RE network. Choose the items with the filter and set how many of each to keep.</description>
+    <thingClass>RimWarehub.AppliedRimEnergy.Building_REOutputBus</thingClass>
+    <uiOrder>8006</uiOrder>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Buildings/OutputBus/REOutputBus</texPath>
+      <graphicClass>RimWarehub.Graphic_WarehubTerminal</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToBuild>1000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Mass>5</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+      <RWARE_RymtusFlawless>5</RWARE_RymtusFlawless>
+    </costList>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+    <inspectorTabs>
+      <li>RimWarehub.AppliedRimEnergy.ITab_REBusFilter</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="RimWarehub.AppliedRimEnergy.CompProperties_RENode">
+        <powerDraw>60</powerDraw>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>RWARE_Research_DigitalHub</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RWARE_WallPanelBase">
+    <defName>RWARE_StorageBus</defName>
+    <label>RE storage bus</label>
+    <description>Connects the container in front of it to the RE network, such as a shelf or another storage building. Its contents become part of the network.</description>
+    <thingClass>RimWarehub.AppliedRimEnergy.Building_REStorageBus</thingClass>
+    <uiOrder>8007</uiOrder>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Buildings/StorageBus/REStorageBus</texPath>
+      <graphicClass>RimWarehub.Graphic_WarehubTerminal</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToBuild>1000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Mass>5</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+      <RWARE_RymtusFlawless>5</RWARE_RymtusFlawless>
+    </costList>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+    <comps>
+      <li Class="RimWarehub.AppliedRimEnergy.CompProperties_RENode">
+        <powerDraw>60</powerDraw>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>RWARE_Research_DigitalHub</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RWARE_BuildingBase">
+    <defName>RWARE_SupplyHub</defName>
+    <label>RE supply hub</label>
+    <description>Links up to 8 workbenches within 8 cells to the RE network. Crafters get digital materials directly at the bench, and finished products can be stored straight into the network. All linked bills can be managed from this building. Also speeds up work at the linked benches.</description>
+    <thingClass>RimWarehub.AppliedRimEnergy.Building_RESupplyHub</thingClass>
+    <uiOrder>8008</uiOrder>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Buildings/SupplyHub/RESupplyHub</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <damageData>
+        <rect>(0.05,0.05,0.9,0.9)</rect>
+      </damageData>
+    </graphicData>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>4000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Mass>30</Mass>
+    </statBases>
+    <costList>
+      <Steel>150</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <RWARE_RymtusFlawless>10</RWARE_RymtusFlawless>
+    </costList>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <inspectorTabs>
+      <li>RimWarehub.AppliedRimEnergy.ITab_REHub</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="RimWarehub.AppliedRimEnergy.CompProperties_RENode">
+        <powerDraw>300</powerDraw>
+      </li>
+      <li Class="CompProperties_Facility">
+        <compClass>RimWarehub.AppliedRimEnergy.CompRESupplyFacility</compClass>
+        <statOffsets>
+          <WorkTableWorkSpeedFactor>0.1</WorkTableWorkSpeedFactor>
+        </statOffsets>
+        <maxSimultaneous>1</maxSimultaneous>
+        <maxDistance>8</maxDistance>
+      </li>
+    </comps>
+    <placeWorkers>
+      <li>RimWarehub.AppliedRimEnergy.PlaceWorker_RENode</li>
+      <li>PlaceWorker_ShowFacilitiesConnections</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>RWARE_Research_DigitalHub</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RWARE_BuildingBase">
+    <defName>RWARE_QuantumBridge</defName>
+    <label>RE quantum bridge</label>
+    <description>Joins two RE networks over any distance, even on different maps. Insert one sync card of a matching pair into each bridge. Both bridges need power from their own power grid. The joined networks can have only one controller.</description>
+    <thingClass>RimWarehub.AppliedRimEnergy.Building_REQuantumBridge</thingClass>
+    <uiOrder>8009</uiOrder>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Buildings/QuantumBridge/REQuantumBridge</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+      <damageData>
+        <rect>(0.05,0.05,0.9,0.9)</rect>
+      </damageData>
+    </graphicData>
+    <size>(2,2)</size>
+    <rotatable>false</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <statBases>
+      <MaxHitPoints>400</MaxHitPoints>
+      <WorkToBuild>12000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <costList>
+      <Steel>200</Steel>
+      <Plasteel>50</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+      <RWARE_RymtusFlawless>25</RWARE_RymtusFlawless>
+    </costList>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>3000</basePowerConsumption>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="RimWarehub.AppliedRimEnergy.CompProperties_RENode">
+        <isTransmitter>true</isTransmitter>
+      </li>
+    </comps>
+    <placeWorkers>
+      <li>RimWarehub.AppliedRimEnergy.PlaceWorker_RENode</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>RWARE_Research_QuantumLink</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RWARE_BuildingBase">
+    <defName>RWARE_Transmitter</defName>
+    <label>RE transmitter</label>
+    <description>While running, wireless terminals bound to this network also work on other maps, and orbital trade beacons near any part of the network can trade all of its contents across maps.</description>
+    <thingClass>RimWarehub.AppliedRimEnergy.Building_RETransmitter</thingClass>
+    <uiOrder>8010</uiOrder>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Buildings/Transmitter/RETransmitter</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <damageData>
+        <rect>(0.05,0.05,0.9,0.9)</rect>
+      </damageData>
+    </graphicData>
+    <rotatable>false</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>6000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Mass>30</Mass>
+    </statBases>
+    <costList>
+      <Steel>150</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentSpacer>1</ComponentSpacer>
+      <RWARE_RymtusFlawless>15</RWARE_RymtusFlawless>
+    </costList>
+    <constructionSkillPrerequisite>7</constructionSkillPrerequisite>
+    <comps>
+      <li Class="RimWarehub.AppliedRimEnergy.CompProperties_RENode">
+        <powerDraw>800</powerDraw>
+      </li>
+    </comps>
+    <placeWorkers>
+      <li>RimWarehub.AppliedRimEnergy.PlaceWorker_RENode</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>RWARE_Research_QuantumLink</li>
+    </researchPrerequisites>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <JobDef>
+    <defName>RWARE_InsertStorageUnit</defName>
+    <driverClass>RimWarehub.AppliedRimEnergy.JobDriver_InsertStorageUnit</driverClass>
+    <reportString>inserting TargetA into TargetB.</reportString>
+  </JobDef>
+
+  <JobDef>
+    <defName>RWARE_InsertSyncCard</defName>
+    <driverClass>RimWarehub.AppliedRimEnergy.JobDriver_InsertSyncCard</driverClass>
+    <reportString>inserting TargetA into TargetB.</reportString>
+  </JobDef>
+
+  <JobDef>
+    <defName>RWARE_BindWireless</defName>
+    <driverClass>RimWarehub.AppliedRimEnergy.JobDriver_BindWireless</driverClass>
+    <reportString>binding a wireless terminal to TargetA.</reportString>
+  </JobDef>
+
+  <!-- 經由 RE 終端（或無線）取用數位物品，拿到後接著做原本的事 -->
+  <JobDef>
+    <defName>RWARE_FetchToInventory</defName>
+    <driverClass>RimWarehub.AppliedRimEnergy.JobDriver_REFetch</driverClass>
+    <reportString>fetching TargetB.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JobDef>
+    <defName>RWARE_FetchToHands</defName>
+    <driverClass>RimWarehub.AppliedRimEnergy.JobDriver_REFetch</driverClass>
+    <reportString>fetching TargetB.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+    <carryThingAfterJob>true</carryThingAfterJob>
+    <dropThingBeforeJob>false</dropThingBeforeJob>
+  </JobDef>
+
+  <JobDef>
+    <defName>RWARE_FetchToIngest</defName>
+    <driverClass>RimWarehub.AppliedRimEnergy.JobDriver_REFetch</driverClass>
+    <reportString>fetching TargetB.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+    <playerInterruptible>true</playerInterruptible>
+  </JobDef>
+
+  <JobDef>
+    <defName>RWARE_FetchToRefuel</defName>
+    <driverClass>RimWarehub.AppliedRimEnergy.JobDriver_REFetch</driverClass>
+    <reportString>fetching TargetB.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JobDef>
+    <defName>RWARE_FetchToFeedBaby</defName>
+    <driverClass>RimWarehub.AppliedRimEnergy.JobDriver_REFetch</driverClass>
+    <reportString>fetching TargetB.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JobDef>
+    <defName>RWARE_FetchToWear</defName>
+    <driverClass>RimWarehub.AppliedRimEnergy.JobDriver_REFetch</driverClass>
+    <reportString>fetching TargetB.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JobDef>
+    <defName>RWARE_FetchToReload</defName>
+    <driverClass>RimWarehub.AppliedRimEnergy.JobDriver_REFetch</driverClass>
+    <reportString>fetching TargetB.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JobDef>
+    <defName>RWARE_FetchToTransporter</defName>
+    <driverClass>RimWarehub.AppliedRimEnergy.JobDriver_REFetch</driverClass>
+    <reportString>fetching TargetB.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JobDef>
+    <defName>RWARE_FetchToCaravan</defName>
+    <driverClass>RimWarehub.AppliedRimEnergy.JobDriver_REFetch</driverClass>
+    <reportString>fetching TargetB.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JobDef>
+    <defName>RWARE_FillIncubator</defName>
+    <driverClass>RimWarehub.AppliedRimEnergy.JobDriver_FillIncubator</driverClass>
+    <reportString>filling TargetA.</reportString>
+    <suspendable>false</suspendable>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    <dropThingBeforeJob>false</dropThingBeforeJob>
+  </JobDef>
+
+  <JobDef>
+    <defName>RWARE_HarvestIncubator</defName>
+    <driverClass>RimWarehub.AppliedRimEnergy.JobDriver_HarvestIncubator</driverClass>
+    <reportString>harvesting TargetA.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+
+  <WorkGiverDef>
+    <defName>RWARE_FillIncubatorWork</defName>
+    <label>fill crystal incubators</label>
+    <giverClass>RimWarehub.AppliedRimEnergy.WorkGiver_FillIncubator</giverClass>
+    <workType>Hauling</workType>
+    <verb>fill</verb>
+    <gerund>filling</gerund>
+    <priorityInType>19</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <canBeDoneByMechs>false</canBeDoneByMechs>
+  </WorkGiverDef>
+
+  <WorkGiverDef>
+    <defName>RWARE_HarvestIncubatorWork</defName>
+    <label>harvest crystal incubators</label>
+    <giverClass>RimWarehub.AppliedRimEnergy.WorkGiver_HarvestIncubator</giverClass>
+    <workType>Growing</workType>
+    <verb>harvest</verb>
+    <gerund>harvesting</gerund>
+    <priorityInType>45</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <canBeDoneByMechs>false</canBeDoneByMechs>
+  </WorkGiverDef>
+
+  <WorkGiverDef>
+    <defName>RWARE_DoBillsComponentBench</defName>
+    <label>make things at RE component bench</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Crafting</workType>
+    <verb>work at</verb>
+    <gerund>working at</gerund>
+    <priorityInType>95</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <fixedBillGiverDefs>
+      <li>RWARE_ComponentBench</li>
+    </fixedBillGiverDefs>
+    <prioritizeSustains>true</prioritizeSustains>
+  </WorkGiverDef>
+
+  <!-- 工作台連結供應中樞時才會出現在存放方式裡 -->
+  <BillStoreModeDef>
+    <defName>RWARE_StoreInNetwork</defName>
+    <label>store in RE network</label>
+    <listOrder>20</listOrder>
+  </BillStoreModeDef>
+
+  <!-- 只在第一個研究完成時送一次，不會隨機發生 -->
+  <IncidentDef>
+    <defName>RWARE_RymtusPodCrash</defName>
+    <label>Rymtus supply pod crash</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>RimWarehub.AppliedRimEnergy.IncidentWorker_RymtusPod</workerClass>
+    <baseChance>0</baseChance>
+    <canOccurOnAllPlanetLayers>true</canOccurOnAllPlanetLayers>
+    <letterLabel>Rymtus supply pods</letterLabel>
+    <letterText>A cluster of supply pods is crashing nearby.\n\nYour study of Rymtus crystals caught the attention of an unknown sender. The pods carry a Rymtus core and enough crystals to build a crystal incubator.\n\nThe core decays above 0°C, so keep it frozen or use it soon.</letterText>
+    <letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+
+</Defs>

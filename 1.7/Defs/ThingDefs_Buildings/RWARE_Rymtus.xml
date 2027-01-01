@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="RWARE_BuildingBase">
+    <defName>RWARE_CrystalIncubator</defName>
+    <label>crystal incubator</label>
+    <description>Grows Rymtus crystal embryos or flawed Rymtus crystals into flawless Rymtus crystals, one for one. Holds up to 20. Must be indoors and needs power and neutroamine. Growth takes 5 days at 10°C. It is faster in the cold and stops above 25°C. The contents never spoil.</description>
+    <thingClass>RimWarehub.AppliedRimEnergy.Building_RECrystalIncubator</thingClass>
+    <uiOrder>9030</uiOrder>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Buildings/CrystalIncubator/RECrystalIncubator</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <damageData>
+        <rect>(0.05,0.05,0.9,0.9)</rect>
+      </damageData>
+    </graphicData>
+    <rotatable>false</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsProduction</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>3000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Mass>25</Mass>
+    </statBases>
+    <costList>
+      <RWARE_RymtusCore>1</RWARE_RymtusCore>
+      <RWARE_RymtusFlawless>30</RWARE_RymtusFlawless>
+      <Steel>50</Steel>
+    </costList>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>400</basePowerConsumption>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <!-- 實際消耗由催生器自己計算，只在生長時扣 -->
+      <li Class="CompProperties_Refuelable">
+        <fuelLabel>neutroamine</fuelLabel>
+        <fuelConsumptionRate>0.0666667</fuelConsumptionRate>
+        <fuelCapacity>10</fuelCapacity>
+        <fuelFilter>
+          <thingDefs>
+            <li>Neutroamine</li>
+          </thingDefs>
+        </fuelFilter>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+        <canEjectFuel>true</canEjectFuel>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>RWARE_Research_AppliedRimEnergy</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="BenchBase">
+    <defName>RWARE_ComponentBench</defName>
+    <label>RE component bench</label>
+    <description>A workbench for making Rymtus crystal embryos, RE storage units, sync cards and wireless terminals.</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <designationCategory>RimWarehub</designationCategory>
+    <uiOrder>9031</uiOrder>
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Buildings/ComponentBench/REComponentBench</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,1)</drawSize>
+      <damageData>
+        <rect>(0.05,0.05,0.9,0.9)</rect>
+      </damageData>
+    </graphicData>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.20</staticSunShadowHeight>
+    <altitudeLayer>Building</altitudeLayer>
+    <fillPercent>0.5</fillPercent>
+    <statBases>
+      <MaxHitPoints>180</MaxHitPoints>
+      <WorkToBuild>3000</WorkToBuild>
+      <Flammability>1.0</Flammability>
+      <Mass>40</Mass>
+    </statBases>
+    <costList>
+      <Steel>150</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <size>(3,1)</size>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <surfaceType>Item</surfaceType>
+    <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+    <constructEffect>ConstructMetal</constructEffect>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <shortCircuitInRain>true</shortCircuitInRain>
+        <basePowerConsumption>250</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_AffectedByFacilities">
+        <linkableFacilities>
+          <li>ToolCabinet</li>
+        </linkableFacilities>
+      </li>
+      <li Class="CompProperties_Breakdownable" />
+    </comps>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+      <workTableNotInRoomRoleFactor>0.8</workTableNotInRoomRoleFactor>
+    </building>
+    <placeWorkers>
+      <li>PlaceWorker_ShowFacilitiesConnections</li>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>RWARE_Research_AppliedRimEnergy</li>
+    </researchPrerequisites>
+  </ThingDef>
+</Defs>

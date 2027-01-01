@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <RWARE_Cable.label>RE線纜</RWARE_Cable.label>
+  <RWARE_Cable.description>同時傳送 RE 網路的資料與電力。RE 裝置會自動連到 6 格內最近的線纜、RE控制器或量子橋。可以鋪在牆和其他建築下面，也可以和電線放在同一格。</RWARE_Cable.description>
+  <RWARE_HiddenCable.label>RE藏線纜</RWARE_HiddenCable.label>
+  <RWARE_HiddenCable.description>藏在地板下的 RE線纜，功能和一般的相同。比較耐用，但建造較慢，也比較貴。</RWARE_HiddenCable.description>
+  <RWARE_Controller.label>RE控制器</RWARE_Controller.label>
+  <RWARE_Controller.description>RE 網路的核心。用 RE線纜接在一起的裝置和已連結的儲存櫃共用同一個倉儲網路。整個線纜網路的電力都由控制器負擔。一條線纜網路只能有一座控制器。\n\n可以直接蓋在倉儲控制器上升級，網路名稱和連結都會保留。</RWARE_Controller.description>
+  <RWARE_Terminal.label>RE終端</RWARE_Terminal.label>
+  <RWARE_Terminal.description>RE 網路的牆掛存取點。小人把物品搬到這裡，存進儲存櫃、數位儲存或匯流排接的容器；要用東西時也會走過來拿。可以打開它取出物品。\n\n可以直接蓋在牆掛終端上升級。</RWARE_Terminal.description>
+  <RWARE_DriveArray.label>RE驅動陣列</RWARE_DriveArray.label>
+  <RWARE_DriveArray.description>最多插 8 個 RE儲存單元，讓它們接上 RE 網路。選取殖民者後，在儲存單元或陣列上按右鍵就能插入。拔出時內容會留在單元裡。</RWARE_DriveArray.description>
+  <RWARE_InputBus.label>RE輸入匯流排</RWARE_InputBus.label>
+  <RWARE_InputBus.description>把面板前面那一格的物品送進 RE 網路，每秒一疊。可以用過濾設定要收哪些物品。</RWARE_InputBus.description>
+  <RWARE_OutputBus.label>RE輸出匯流排</RWARE_OutputBus.label>
+  <RWARE_OutputBus.description>從 RE 網路取出物品，補到面板前面那一格。用過濾選擇物品，並設定每種要保持幾個。</RWARE_OutputBus.description>
+  <RWARE_StorageBus.label>RE儲存匯流排</RWARE_StorageBus.label>
+  <RWARE_StorageBus.description>把面板前面的容器接上 RE 網路，例如貨架或其他儲存建築。裡面的物品會成為網路的一部分。</RWARE_StorageBus.description>
+  <RWARE_SupplyHub.label>RE供應中樞</RWARE_SupplyHub.label>
+  <RWARE_SupplyHub.description>把 8 格內最多 8 座工作台接上 RE 網路。製作時，數位材料會直接出現在工作台上，成品也可以直接存入網路。所有連結工作台的工作都能在這裡管理。連結的工作台工作速度也會提高。</RWARE_SupplyHub.description>
+  <RWARE_QuantumBridge.label>RE量子橋</RWARE_QuantumBridge.label>
+  <RWARE_QuantumBridge.description>把兩處的 RE 網路連在一起，不限距離，不同地圖也可以。兩座量子橋各插一張同編號的網路同步卡就會連線。兩邊都要接上各自的電網，連在一起的網路只能有一座控制器。</RWARE_QuantumBridge.description>
+  <RWARE_Transmitter.label>RE網路發信器</RWARE_Transmitter.label>
+  <RWARE_Transmitter.description>運作時，綁定這個網路的無線存取終端在其他地圖也能使用；軌道貿易信標範圍內有這個網路的任何裝置時，可以跨地圖買賣整個網路的物品。</RWARE_Transmitter.description>
+  <RWARE_CrystalIncubator.label>晶體催生器</RWARE_CrystalIncubator.label>
+  <RWARE_CrystalIncubator.description>把 Rymtus 晶體原胚或瑕疵 Rymtus 晶體一對一培養成無暇 Rymtus 晶體，最多裝 20 個。必須在室內，需要電力和中性胺。10°C 時要 5 天，越冷越快，高於 25°C 會停止。裡面的東西不會壞掉。</RWARE_CrystalIncubator.description>
+  <RWARE_ComponentBench.label>RE元件工作台</RWARE_ComponentBench.label>
+  <RWARE_ComponentBench.description>用來製作 Rymtus 晶體原胚、RE儲存單元、網路同步卡和無線存取終端的工作台。</RWARE_ComponentBench.description>
+  <RWARE_CrystalIncubator.comps.CompRefuelable.fuelLabel>中性胺</RWARE_CrystalIncubator.comps.CompRefuelable.fuelLabel>
+  <RWARE_RymtusCore.label>Rymtus 晶核</RWARE_RymtusCore.label>
+  <RWARE_RymtusCore.description>極為稀有的晶體核心，是建造晶體催生器的材料。在 0°C 以上會衰變，大約 15 天後消失，請冷凍或放進 RE儲存單元。</RWARE_RymtusCore.description>
+  <RWARE_RymtusFlawed.label>瑕疵 Rymtus 晶體</RWARE_RymtusFlawed.label>
+  <RWARE_RymtusFlawed.description>充滿缺陷的 Rymtus 晶體，埋在地底深處。可以直接放進晶體催生器，但先做成原胚，得到的數量是五倍。</RWARE_RymtusFlawed.description>
+  <RWARE_RymtusEmbryo.label>Rymtus 晶體原胚</RWARE_RymtusEmbryo.label>
+  <RWARE_RymtusEmbryo.description>Rymtus 晶體的雛形，在晶體催生器裡會長成無暇 Rymtus 晶體。</RWARE_RymtusEmbryo.description>
+  <RWARE_RymtusFlawless.label>無暇 Rymtus 晶體</RWARE_RymtusFlawless.label>
+  <RWARE_RymtusFlawless.description>毫無缺陷的 Rymtus 晶體，能把物質當成資料保存與傳送，是 RE 建築與裝置的主要材料。</RWARE_RymtusFlawless.description>
+  <RWARE_StorageUnit_8x.label>RE儲存單元 8x</RWARE_StorageUnit_8x.label>
+  <RWARE_StorageUnit_8x.description>把物品變成資料保存，最多 8 疊、63 種。裡面的物品不會變質。插進 RE驅動陣列才能使用。單元被摧毀時，內容會一起消失。</RWARE_StorageUnit_8x.description>
+  <RWARE_StorageUnit_16x.label>RE儲存單元 16x</RWARE_StorageUnit_16x.label>
+  <RWARE_StorageUnit_16x.description>把物品變成資料保存，最多 16 疊、63 種。裡面的物品不會變質。插進 RE驅動陣列才能使用。單元被摧毀時，內容會一起消失。用空的 8x 單元升級而成。</RWARE_StorageUnit_16x.description>
+  <RWARE_StorageUnit_32x.label>RE儲存單元 32x</RWARE_StorageUnit_32x.label>
+  <RWARE_StorageUnit_32x.description>把物品變成資料保存，最多 32 疊、63 種。裡面的物品不會變質。插進 RE驅動陣列才能使用。單元被摧毀時，內容會一起消失。用空的 16x 單元升級而成。</RWARE_StorageUnit_32x.description>
+  <RWARE_StorageUnit_64x.label>RE儲存單元 64x</RWARE_StorageUnit_64x.label>
+  <RWARE_StorageUnit_64x.description>把物品變成資料保存，最多 64 疊、63 種。裡面的物品不會變質。插進 RE驅動陣列才能使用。單元被摧毀時，內容會一起消失。用空的 32x 單元升級而成。</RWARE_StorageUnit_64x.description>
+  <RWARE_StorageUnit_128x.label>RE儲存單元 128x</RWARE_StorageUnit_128x.label>
+  <RWARE_StorageUnit_128x.description>把物品變成資料保存，最多 128 疊、63 種。裡面的物品不會變質。插進 RE驅動陣列才能使用。單元被摧毀時，內容會一起消失。用空的 64x 單元升級而成。</RWARE_StorageUnit_128x.description>
+  <RWARE_StorageUnit_256x.label>RE儲存單元 256x</RWARE_StorageUnit_256x.label>
+  <RWARE_StorageUnit_256x.description>把物品變成資料保存，最多 256 疊、63 種。裡面的物品不會變質。插進 RE驅動陣列才能使用。單元被摧毀時，內容會一起消失。用空的 128x 單元升級而成。</RWARE_StorageUnit_256x.description>
+  <RWARE_SyncCard.label>網路同步卡</RWARE_SyncCard.label>
+  <RWARE_SyncCard.description>一次製作兩張，編號相同。把同編號的兩張卡分別插進兩座量子橋，就能連接兩邊的網路。遺失其中一張無法補做。</RWARE_SyncCard.description>
+  <RWARE_WirelessTerminal.label>無線存取終端</RWARE_WirelessTerminal.label>
+  <RWARE_WirelessTerminal.description>戴在腰部。綁定 RE 網路後，配戴者在同一張地圖的任何地方都能直接取用網路裡的物品，不用走到終端。網路有發信器時，在其他地圖也能使用。綁定方式：選取配戴者，在 RE終端上按右鍵。服裝方案預設沒有勾選它，請在方案裡勾選，或按右鍵命令小人穿上，否則小人會自己脫掉。\n\n不會磨損，也不算衣物。</RWARE_WirelessTerminal.description>
+
+</LanguageData>

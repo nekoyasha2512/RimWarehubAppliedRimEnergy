@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/TraderKindDef[defName="Orbital_Exotic"]/stockGenerators</xpath>
+    <value>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>RWARE_RymtusCore</thingDef>
+        <countRange>-15~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>RWARE_RymtusFlawed</thingDef>
+        <countRange>5~20</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>RWARE_RymtusFlawless</thingDef>
+        <countRange>-5~15</countRange>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/TraderKindDef[defName="Caravan_Outlander_Exotic"]/stockGenerators</xpath>
+    <value>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>RWARE_RymtusCore</thingDef>
+        <countRange>-15~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>RWARE_RymtusFlawed</thingDef>
+        <countRange>5~20</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>RWARE_RymtusFlawless</thingDef>
+        <countRange>-5~15</countRange>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/TraderKindDef[defName="Orbital_BulkGoods"]/stockGenerators</xpath>
+    <value>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>RWARE_RymtusFlawed</thingDef>
+        <countRange>-10~20</countRange>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/TraderKindDef[defName="Caravan_Outlander_BulkGoods"]/stockGenerators</xpath>
+    <value>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>RWARE_RymtusFlawed</thingDef>
+        <countRange>-10~20</countRange>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

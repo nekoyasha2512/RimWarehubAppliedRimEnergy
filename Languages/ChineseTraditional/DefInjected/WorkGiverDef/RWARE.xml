@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <RWARE_FillIncubatorWork.label>為晶體催生器裝料</RWARE_FillIncubatorWork.label>
+  <RWARE_FillIncubatorWork.verb>裝料</RWARE_FillIncubatorWork.verb>
+  <RWARE_FillIncubatorWork.gerund>裝料</RWARE_FillIncubatorWork.gerund>
+  <RWARE_HarvestIncubatorWork.label>採收晶體催生器</RWARE_HarvestIncubatorWork.label>
+  <RWARE_HarvestIncubatorWork.verb>採收</RWARE_HarvestIncubatorWork.verb>
+  <RWARE_HarvestIncubatorWork.gerund>採收</RWARE_HarvestIncubatorWork.gerund>
+  <RWARE_DoBillsComponentBench.label>在 RE元件工作台製作物品</RWARE_DoBillsComponentBench.label>
+  <RWARE_DoBillsComponentBench.verb>操作</RWARE_DoBillsComponentBench.verb>
+  <RWARE_DoBillsComponentBench.gerund>操作</RWARE_DoBillsComponentBench.gerund>
+
+</LanguageData>

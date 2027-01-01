@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 占一格地面的 RE 建築 -->
+  <ThingDef Name="RWARE_BuildingBase" ParentName="BuildingBase" Abstract="True">
+    <designationCategory>RimWarehub</designationCategory>
+    <tickerType>Normal</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.5</staticSunShadowHeight>
+    <canOverlapZones>false</canOverlapZones>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <techLevel>Spacer</techLevel>
+    <constructEffect>ConstructMetal</constructEffect>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+    </building>
+  </ThingDef>
+
+  <!-- 掛在牆上的 RE 面板。貼圖方向由本體的 Graphic_WarehubTerminal 對調 -->
+  <ThingDef Name="RWARE_WallPanelBase" ParentName="BuildingBase" Abstract="True">
+    <designationCategory>RimWarehub</designationCategory>
+    <tickerType>Normal</tickerType>
+    <altitudeLayer>BuildingOnTop</altitudeLayer>
+    <passability>Standable</passability>
+    <pathCost>0</pathCost>
+    <rotatable>true</rotatable>
+    <canOverlapZones>true</canOverlapZones>
+    <terrainAffordanceNeeded IsNull="True" />
+    <techLevel>Spacer</techLevel>
+    <constructEffect>ConstructMetal</constructEffect>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <building>
+      <isEdifice>false</isEdifice>
+      <isAttachment>true</isAttachment>
+      <blueprintClass>Blueprint_Build</blueprintClass>
+      <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+    </building>
+    <placeWorkers>
+      <li>RimWarehub.AppliedRimEnergy.PlaceWorker_REWallPanel</li>
+    </placeWorkers>
+  </ThingDef>
+
+</Defs>

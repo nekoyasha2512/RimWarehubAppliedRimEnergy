@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ApparelLayerDef>
+    <defName>RWARE_Device</defName>
+    <label>device</label>
+    <drawOrder>350</drawOrder>
+  </ApparelLayerDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>RWARE_SyncCard</defName>
+    <label>network sync card</label>
+    <description>Made in pairs that share one number. Insert one card of a pair into each of two quantum bridges to join their networks. A single card cannot be replaced.</description>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Things/SyncCard/RESyncCard</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <resourceReadoutPriority>Uncounted</resourceReadoutPriority>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <drawGUIOverlay>false</drawGUIOverlay>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+    <burnableByRecipe>false</burnableByRecipe>
+    <smeltable>false</smeltable>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>300</MarketValue>
+      <Mass>0.1</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <comps>
+      <li Class="RimWarehub.AppliedRimEnergy.CompProperties_RESyncCard" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ApparelNoQualityBase">
+    <defName>RWARE_WirelessTerminal</defName>
+    <label>wireless access terminal</label>
+    <description>Worn at the waist. After it is bound to an RE network, the wearer can fetch items from that network anywhere on the same map without walking to a terminal. With an RE transmitter it works on every map. To bind it, select the wearer and right-click an RE terminal. New apparel policies leave it unticked, so tick it in the policy or right-click it to force wearing; otherwise pawns take it off by themselves.\n\nDoes not wear out and does not count as clothing.</description>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Things/WirelessTerminal/REWirelessTerminal</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.8,0.8)</drawSize>
+    </graphicData>
+    <techLevel>Spacer</techLevel>
+    <burnableByRecipe>false</burnableByRecipe>
+    <smeltable>false</smeltable>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>1</Mass>
+      <Flammability>0.2</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+      <EquipDelay>1</EquipDelay>
+      <WorkToMake>12000</WorkToMake>
+    </statBases>
+    <costList>
+      <Plasteel>30</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+      <RWARE_RymtusFlawless>10</RWARE_RymtusFlawless>
+    </costList>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+      <researchPrerequisite>RWARE_Research_QuantumLink</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Cook</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <recipeUsers>
+        <li>RWARE_ComponentBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <useIngredientsForColor>false</useIngredientsForColor>
+      <displayPriority>300</displayPriority>
+    </recipeMaker>
+    <thingCategories>
+      <li>ApparelUtility</li>
+    </thingCategories>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <careIfWornByCorpse>false</careIfWornByCorpse>
+      <careIfDamaged>false</careIfDamaged>
+      <wearPerDay>0</wearPerDay>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+      <canBeGeneratedToSatisfyToxicEnvironmentResistance>false</canBeGeneratedToSatisfyToxicEnvironmentResistance>
+      <bodyPartGroups>
+        <li>Waist</li>
+      </bodyPartGroups>
+      <layers>
+        <li>RWARE_Device</li>
+      </layers>
+      <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+    </apparel>
+    <comps>
+      <li Class="RimWarehub.AppliedRimEnergy.CompProperties_REWireless" />
+    </comps>
+  </ThingDef>
+</Defs>

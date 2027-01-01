@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>RWARE_RymtusCore</defName>
+    <label>Rymtus core</label>
+    <description>An extremely rare crystal core, needed to build a crystal incubator. It decays and disappears after about 15 days above 0°C. Keep it frozen or in an RE storage unit.</description>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Things/Rymtus/RymtusCore</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <useHitPoints>false</useHitPoints>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <soundInteract>ChunkRock_Drop</soundInteract>
+    <soundDrop>ChunkRock_Drop</soundDrop>
+    <techLevel>Spacer</techLevel>
+    <statBases>
+      <MarketValue>2200</MarketValue>
+      <Mass>1</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>-2</Beauty>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <burnableByRecipe>false</burnableByRecipe>
+    <smeltable>false</smeltable>
+    <stackLimit>10</stackLimit>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>15</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+    <thingSetMakerTags>
+      <li>RewardStandardLowFreq</li>
+    </thingSetMakerTags>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RWARE_RymtusFlawed</defName>
+    <label>flawed Rymtus crystal</label>
+    <description>A Rymtus crystal full of defects, found deep underground. Can be grown in a crystal incubator directly, but making embryos from it first gives five times as much.</description>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Things/Rymtus/RymtusFlawed</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <useHitPoints>false</useHitPoints>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <soundInteract>ChunkRock_Drop</soundInteract>
+    <soundDrop>ChunkRock_Drop</soundDrop>
+    <techLevel>Spacer</techLevel>
+    <statBases>
+      <MarketValue>12</MarketValue>
+      <Mass>0.3</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>-2</Beauty>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <burnableByRecipe>false</burnableByRecipe>
+    <smeltable>false</smeltable>
+    <deepCommonality>0.5</deepCommonality>
+    <deepCountPerPortion>5</deepCountPerPortion>
+    <deepLumpSizeRange>1~5</deepLumpSizeRange>
+    <thingSetMakerTags>
+      <li>RewardStandardHighFreq</li>
+    </thingSetMakerTags>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RWARE_RymtusEmbryo</defName>
+    <label>Rymtus crystal embryo</label>
+    <description>The seed of a Rymtus crystal. Grows into a flawless Rymtus crystal in a crystal incubator.</description>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Things/Rymtus/RymtusEmbryo</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <useHitPoints>false</useHitPoints>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <soundInteract>ChunkRock_Drop</soundInteract>
+    <soundDrop>ChunkRock_Drop</soundDrop>
+    <techLevel>Spacer</techLevel>
+    <statBases>
+      <MarketValue>4</MarketValue>
+      <Mass>0.3</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>-2</Beauty>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <burnableByRecipe>false</burnableByRecipe>
+    <smeltable>false</smeltable>
+
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RWARE_RymtusFlawless</defName>
+    <label>flawless Rymtus crystal</label>
+    <description>A perfect Rymtus crystal that can hold and move matter as data. The main material of RE buildings and devices.</description>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Things/Rymtus/RymtusFlawless</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <useHitPoints>false</useHitPoints>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <soundInteract>ChunkRock_Drop</soundInteract>
+    <soundDrop>ChunkRock_Drop</soundDrop>
+    <techLevel>Spacer</techLevel>
+    <statBases>
+      <MarketValue>40</MarketValue>
+      <Mass>0.3</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>-2</Beauty>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <burnableByRecipe>false</burnableByRecipe>
+    <smeltable>false</smeltable>
+    <thingSetMakerTags>
+      <li>RewardStandardMidFreq</li>
+    </thingSetMakerTags>
+  </ThingDef>
+</Defs>

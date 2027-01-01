@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Mines 2.0：礦場可以挖瑕疵晶體。沒有載入時跳過 -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Mines 2.0</li>
+    </mods>
+    <match Class="PatchOperationAddModExtension">
+      <xpath>/Defs/ThingDef[defName="RWARE_RymtusFlawed"]</xpath>
+      <value>
+        <li Class="MinesAutomatedExtension.MineableSettings">
+          <researchPrerequisites>
+            <li>MinesAutomated_ResearchProjectDef_minecraft</li>
+          </researchPrerequisites>
+          <workOffset>600</workOffset>
+          <mineableYield>1</mineableYield>
+        </li>
+      </value>
+    </match>
+  </Operation>
+
+</Patch>

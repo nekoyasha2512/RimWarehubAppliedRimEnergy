@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Make_RWARE_StorageUnit_8x.label>製作 RE儲存單元 8x</Make_RWARE_StorageUnit_8x.label>
+  <Make_RWARE_StorageUnit_8x.description>製作 RE儲存單元 8x。</Make_RWARE_StorageUnit_8x.description>
+  <Make_RWARE_StorageUnit_8x.jobString>正在製作 RE儲存單元 8x。</Make_RWARE_StorageUnit_8x.jobString>
+  <Make_RWARE_StorageUnit_16x.label>製作 RE儲存單元 16x</Make_RWARE_StorageUnit_16x.label>
+  <Make_RWARE_StorageUnit_16x.description>用空的 8x 單元製作 RE儲存單元 16x。</Make_RWARE_StorageUnit_16x.description>
+  <Make_RWARE_StorageUnit_16x.jobString>正在製作 RE儲存單元 16x。</Make_RWARE_StorageUnit_16x.jobString>
+  <Make_RWARE_StorageUnit_32x.label>製作 RE儲存單元 32x</Make_RWARE_StorageUnit_32x.label>
+  <Make_RWARE_StorageUnit_32x.description>用空的 16x 單元製作 RE儲存單元 32x。</Make_RWARE_StorageUnit_32x.description>
+  <Make_RWARE_StorageUnit_32x.jobString>正在製作 RE儲存單元 32x。</Make_RWARE_StorageUnit_32x.jobString>
+  <Make_RWARE_StorageUnit_64x.label>製作 RE儲存單元 64x</Make_RWARE_StorageUnit_64x.label>
+  <Make_RWARE_StorageUnit_64x.description>用空的 32x 單元製作 RE儲存單元 64x。</Make_RWARE_StorageUnit_64x.description>
+  <Make_RWARE_StorageUnit_64x.jobString>正在製作 RE儲存單元 64x。</Make_RWARE_StorageUnit_64x.jobString>
+  <Make_RWARE_StorageUnit_128x.label>製作 RE儲存單元 128x</Make_RWARE_StorageUnit_128x.label>
+  <Make_RWARE_StorageUnit_128x.description>用空的 64x 單元製作 RE儲存單元 128x。</Make_RWARE_StorageUnit_128x.description>
+  <Make_RWARE_StorageUnit_128x.jobString>正在製作 RE儲存單元 128x。</Make_RWARE_StorageUnit_128x.jobString>
+  <Make_RWARE_StorageUnit_256x.label>製作 RE儲存單元 256x</Make_RWARE_StorageUnit_256x.label>
+  <Make_RWARE_StorageUnit_256x.description>用空的 128x 單元製作 RE儲存單元 256x。</Make_RWARE_StorageUnit_256x.description>
+  <Make_RWARE_StorageUnit_256x.jobString>正在製作 RE儲存單元 256x。</Make_RWARE_StorageUnit_256x.jobString>
+  <Make_RWARE_WirelessTerminal.label>製作無線存取終端</Make_RWARE_WirelessTerminal.label>
+  <Make_RWARE_WirelessTerminal.description>製作無線存取終端。</Make_RWARE_WirelessTerminal.description>
+  <Make_RWARE_WirelessTerminal.jobString>正在製作無線存取終端。</Make_RWARE_WirelessTerminal.jobString>
+  <RWARE_MakeEmbryo_Flawed.label>製作 Rymtus 晶體原胚（瑕疵晶體）</RWARE_MakeEmbryo_Flawed.label>
+  <RWARE_MakeEmbryo_Flawed.description>用 1 個瑕疵晶體和 10 個石磚製作 5 個 Rymtus 晶體原胚。</RWARE_MakeEmbryo_Flawed.description>
+  <RWARE_MakeEmbryo_Flawed.jobString>正在製作 Rymtus 晶體原胚。</RWARE_MakeEmbryo_Flawed.jobString>
+  <RWARE_MakeEmbryo_Neutroamine.label>製作 Rymtus 晶體原胚（中性胺）</RWARE_MakeEmbryo_Neutroamine.label>
+  <RWARE_MakeEmbryo_Neutroamine.description>用 1 個中性胺和 10 個石磚製作 5 個 Rymtus 晶體原胚。</RWARE_MakeEmbryo_Neutroamine.description>
+  <RWARE_MakeEmbryo_Neutroamine.jobString>正在製作 Rymtus 晶體原胚。</RWARE_MakeEmbryo_Neutroamine.jobString>
+  <RWARE_MakeEmbryo_Chemfuel.label>製作 Rymtus 晶體原胚（化學燃料）</RWARE_MakeEmbryo_Chemfuel.label>
+  <RWARE_MakeEmbryo_Chemfuel.description>用 15 個化學燃料和 10 個石磚製作 5 個 Rymtus 晶體原胚。</RWARE_MakeEmbryo_Chemfuel.description>
+  <RWARE_MakeEmbryo_Chemfuel.jobString>正在製作 Rymtus 晶體原胚。</RWARE_MakeEmbryo_Chemfuel.jobString>
+  <RWARE_MakeSyncCards.label>製作網路同步卡 x2</RWARE_MakeSyncCards.label>
+  <RWARE_MakeSyncCards.description>製作兩張編號相同的網路同步卡。</RWARE_MakeSyncCards.description>
+  <RWARE_MakeSyncCards.jobString>正在製作網路同步卡。</RWARE_MakeSyncCards.jobString>
+
+</LanguageData>

@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef Name="RWARE_StorageUnitBase" ParentName="ResourceBase" Abstract="True">
+    <drawerType>MapMeshOnly</drawerType>
+    <resourceReadoutPriority>Uncounted</resourceReadoutPriority>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>1</stackLimit>
+    <drawGUIOverlay>false</drawGUIOverlay>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+    <burnableByRecipe>false</burnableByRecipe>
+    <smeltable>false</smeltable>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <inspectorTabs>
+      <li>RimWarehub.AppliedRimEnergy.ITab_REPartition</li>
+    </inspectorTabs>
+  </ThingDef>
+
+  <ThingDef ParentName="RWARE_StorageUnitBase">
+    <defName>RWARE_StorageUnit_8x</defName>
+    <label>RE storage unit 8x</label>
+    <description>Stores up to 8 stacks as data, of up to 63 different kinds. Items inside do not age or spoil. Insert it into an RE drive array to use it. If the unit is destroyed, its contents are lost.</description>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Things/StorageUnit/REStorageUnit_8x</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>0.5</Mass>
+      <Flammability>0</Flammability>
+      <WorkToMake>2000</WorkToMake>
+    </statBases>
+    <costList>
+      <Steel>20</Steel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+      <RWARE_RymtusFlawless>2</RWARE_RymtusFlawless>
+    </costList>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+      <researchPrerequisite>RWARE_Research_DigitalHub</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Cook</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <recipeUsers>
+        <li>RWARE_ComponentBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>4</Crafting>
+      </skillRequirements>
+      <displayPriority>200</displayPriority>
+    </recipeMaker>
+    <comps>
+      <li Class="RimWarehub.AppliedRimEnergy.CompProperties_REStorageUnit">
+        <fields>8</fields>
+        <powerDraw>15</powerDraw>
+        <slotTexPath>RimWarehubAppliedRimEnergy/Buildings/DriveArray/Slot/REDriveArray_Slot_8x</slotTexPath>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RWARE_StorageUnitBase">
+    <defName>RWARE_StorageUnit_16x</defName>
+    <label>RE storage unit 16x</label>
+    <description>Stores up to 16 stacks as data, of up to 63 different kinds. Items inside do not age or spoil. Insert it into an RE drive array to use it. If the unit is destroyed, its contents are lost. Made from an empty 8x unit.</description>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Things/StorageUnit/REStorageUnit_16x</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>0.5</Mass>
+      <Flammability>0</Flammability>
+      <WorkToMake>3000</WorkToMake>
+    </statBases>
+    <costList>
+      <RWARE_StorageUnit_8x>1</RWARE_StorageUnit_8x>
+      <Steel>10</Steel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+      <RWARE_RymtusFlawless>4</RWARE_RymtusFlawless>
+    </costList>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+      <researchPrerequisite>RWARE_Research_DigitalHub</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Cook</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <recipeUsers>
+        <li>RWARE_ComponentBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <displayPriority>201</displayPriority>
+    </recipeMaker>
+    <comps>
+      <li Class="RimWarehub.AppliedRimEnergy.CompProperties_REStorageUnit">
+        <fields>16</fields>
+        <powerDraw>25</powerDraw>
+        <slotTexPath>RimWarehubAppliedRimEnergy/Buildings/DriveArray/Slot/REDriveArray_Slot_16x</slotTexPath>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RWARE_StorageUnitBase">
+    <defName>RWARE_StorageUnit_32x</defName>
+    <label>RE storage unit 32x</label>
+    <description>Stores up to 32 stacks as data, of up to 63 different kinds. Items inside do not age or spoil. Insert it into an RE drive array to use it. If the unit is destroyed, its contents are lost. Made from an empty 16x unit.</description>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Things/StorageUnit/REStorageUnit_32x</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>0.5</Mass>
+      <Flammability>0</Flammability>
+      <WorkToMake>4000</WorkToMake>
+    </statBases>
+    <costList>
+      <RWARE_StorageUnit_16x>1</RWARE_StorageUnit_16x>
+      <Plasteel>10</Plasteel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+      <RWARE_RymtusFlawless>8</RWARE_RymtusFlawless>
+    </costList>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+      <researchPrerequisite>RWARE_Research_MoreDisks</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Cook</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <recipeUsers>
+        <li>RWARE_ComponentBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <displayPriority>202</displayPriority>
+    </recipeMaker>
+    <comps>
+      <li Class="RimWarehub.AppliedRimEnergy.CompProperties_REStorageUnit">
+        <fields>32</fields>
+        <powerDraw>40</powerDraw>
+        <slotTexPath>RimWarehubAppliedRimEnergy/Buildings/DriveArray/Slot/REDriveArray_Slot_32x</slotTexPath>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RWARE_StorageUnitBase">
+    <defName>RWARE_StorageUnit_64x</defName>
+    <label>RE storage unit 64x</label>
+    <description>Stores up to 64 stacks as data, of up to 63 different kinds. Items inside do not age or spoil. Insert it into an RE drive array to use it. If the unit is destroyed, its contents are lost. Made from an empty 32x unit.</description>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Things/StorageUnit/REStorageUnit_64x</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>0.5</Mass>
+      <Flammability>0</Flammability>
+      <WorkToMake>5000</WorkToMake>
+    </statBases>
+    <costList>
+      <RWARE_StorageUnit_32x>1</RWARE_StorageUnit_32x>
+      <Plasteel>10</Plasteel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+      <RWARE_RymtusFlawless>12</RWARE_RymtusFlawless>
+    </costList>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+      <researchPrerequisite>RWARE_Research_MoreDisks</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Cook</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <recipeUsers>
+        <li>RWARE_ComponentBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <displayPriority>203</displayPriority>
+    </recipeMaker>
+    <comps>
+      <li Class="RimWarehub.AppliedRimEnergy.CompProperties_REStorageUnit">
+        <fields>64</fields>
+        <powerDraw>60</powerDraw>
+        <slotTexPath>RimWarehubAppliedRimEnergy/Buildings/DriveArray/Slot/REDriveArray_Slot_64x</slotTexPath>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RWARE_StorageUnitBase">
+    <defName>RWARE_StorageUnit_128x</defName>
+    <label>RE storage unit 128x</label>
+    <description>Stores up to 128 stacks as data, of up to 63 different kinds. Items inside do not age or spoil. Insert it into an RE drive array to use it. If the unit is destroyed, its contents are lost. Made from an empty 64x unit.</description>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Things/StorageUnit/REStorageUnit_128x</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>0.5</Mass>
+      <Flammability>0</Flammability>
+      <WorkToMake>6000</WorkToMake>
+    </statBases>
+    <costList>
+      <RWARE_StorageUnit_64x>1</RWARE_StorageUnit_64x>
+      <Plasteel>10</Plasteel>
+      <ComponentSpacer>1</ComponentSpacer>
+      <RWARE_RymtusFlawless>20</RWARE_RymtusFlawless>
+    </costList>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+      <researchPrerequisite>RWARE_Research_MoreDisks</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Cook</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <recipeUsers>
+        <li>RWARE_ComponentBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <displayPriority>204</displayPriority>
+    </recipeMaker>
+    <comps>
+      <li Class="RimWarehub.AppliedRimEnergy.CompProperties_REStorageUnit">
+        <fields>128</fields>
+        <powerDraw>90</powerDraw>
+        <slotTexPath>RimWarehubAppliedRimEnergy/Buildings/DriveArray/Slot/REDriveArray_Slot_128x</slotTexPath>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RWARE_StorageUnitBase">
+    <defName>RWARE_StorageUnit_256x</defName>
+    <label>RE storage unit 256x</label>
+    <description>Stores up to 256 stacks as data, of up to 63 different kinds. Items inside do not age or spoil. Insert it into an RE drive array to use it. If the unit is destroyed, its contents are lost. Made from an empty 128x unit.</description>
+    <graphicData>
+      <texPath>RimWarehubAppliedRimEnergy/Things/StorageUnit/REStorageUnit_256x</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>0.5</Mass>
+      <Flammability>0</Flammability>
+      <WorkToMake>8000</WorkToMake>
+    </statBases>
+    <costList>
+      <RWARE_StorageUnit_128x>1</RWARE_StorageUnit_128x>
+      <Plasteel>10</Plasteel>
+      <ComponentSpacer>1</ComponentSpacer>
+      <RWARE_RymtusFlawless>30</RWARE_RymtusFlawless>
+    </costList>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+      <researchPrerequisite>RWARE_Research_MoreDisks</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Cook</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <recipeUsers>
+        <li>RWARE_ComponentBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>9</Crafting>
+      </skillRequirements>
+      <displayPriority>205</displayPriority>
+    </recipeMaker>
+    <comps>
+      <li Class="RimWarehub.AppliedRimEnergy.CompProperties_REStorageUnit">
+        <fields>256</fields>
+        <powerDraw>130</powerDraw>
+        <slotTexPath>RimWarehubAppliedRimEnergy/Buildings/DriveArray/Slot/REDriveArray_Slot_256x</slotTexPath>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

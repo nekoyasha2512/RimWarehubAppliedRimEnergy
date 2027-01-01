@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RimWarehub: Applied RimEnergy</name>
+  <author>MatchaNeko</author>
+  <packageId>MatchaNeko.RimWarehubAppliedRimEnergy</packageId>
+  <modVersion>1.0.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>MatchaNeko.RimWarehub</packageId>
+      <displayName>RimWarehub</displayName>
+      <downloadUrl>https://steamcommunity.com/app/294100/workshop/</downloadUrl>
+      <steamWorkshopUrl>https://steamcommunity.com/app/294100/workshop/</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>MatchaNeko.RimWarehub</li>
+  </loadAfter>
+  <description>邊緣倉儲：應用能源。RimWarehub 的附加模組，把倉儲網路升級成 RE（Rim matter energy）數位儲存：用 RE 線纜連接控制器、終端與驅動陣列，物品數位化存進儲存單元；輸入、輸出、儲存匯流排讓網路自動收發；供應中樞把材料直接送上工作台；量子橋把不同地圖連成同一個網路；無線存取終端讓殖民者隨時取用。需要的 Rymtus 晶體由晶體催生器培育。
+
+An add-on for RimWarehub that upgrades the warehouse network to RE (Rim matter energy) digital storage. Connect controllers, terminals and drive arrays with RE cable and store items digitally in storage cells. Buses move items in and out by themselves, the supply hub feeds workbenches directly, quantum bridges join networks on different maps, and wireless terminals give colonists access anywhere. Grow the Rymtus crystals you need in a crystal incubator.
+
+需要 / Requires: Harmony, RimWarehub.</description>
+</ModMetaData>
